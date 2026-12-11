@@ -7,7 +7,7 @@
   var index = null, bounds = null, seq = 0, timer = null;
   var streets = new StreetLookup({ maxResults: 5000 });
 
-  fetch("search-index.json").then(function (r) { return r.json(); }).then(function (j) { index = j; run(); });
+  fetch(input.getAttribute("data-index")).then(function (r) { return r.json(); }).then(function (j) { index = j; run(); });
 
   function norm(s) {
     return s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();

@@ -7,6 +7,7 @@ Inputs:  data/holidays.json      holiday rules per canton (curated)
 """
 import csv
 import datetime as d
+import hashlib
 import html
 import io
 import json
@@ -140,9 +141,14 @@ def holidays_for(hol, ct, bfs=None):
 
 # ---- html ----
 
+def version(path):
+    """Content hash for cache busting: browsers fetch a script again when it changes."""
+    return hashlib.sha1((ROOT / path).read_bytes()).hexdigest()[:8]
+
+
 def page(title, crumbs, body, prefix, scripts=(), toggle=False):
     title_attrs = " ".join(f'data-title-{l}="{html.escape(title[l])}"' for l in LANGS)
-    js = "".join(f'<script src="{prefix}{s}"></script>\n' for s in ("site.js", *scripts))
+    js = "".join(f'<script src="{prefix}{s}?v={version(s)}"></script>\n' for s in ("site.js", *scripts))
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -237,12 +243,19 @@ def main():
         (ROOT / ct.lower()).mkdir(exist_ok=True)
         (ROOT / ct.lower() / "index.html").write_text(page(ct_title, f'<a href="../">{t(ch)}</a>', body, "../", toggle=True))
 
+    # search index: municipalities and postcode localities
+    index = {
+        "m": {bfs: [m["name"], m["ct"], m["url"]] for bfs, m in munis.items()},
+        "p": [[plz, name, bfs] for plz, name, bfs in places],
+    }
+    (ROOT / "search-index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+
     # home page
     cantons = sorted(hol, key=lambda ct: slug(hol[ct]["name"]["en"]))
     items = "\n".join(f'  <li><a href="{ct.lower()}/">{t(hol[ct]["name"])}</a></li>' for ct in cantons)
     body = f'''<h1>{t(UI["site"])}</h1>
 
-<p><input type="search" id="q" size="40" autocomplete="off" {attrs("placeholder", UI["search"])}></p>
+<p><input type="search" id="q" size="40" autocomplete="off" data-index="search-index.json?v={version("search-index.json")}" {attrs("placeholder", UI["search"])}></p>
 <ul id="results"></ul>
 
 <h2>{t(UI["cantons"])}</h2>
@@ -250,13 +263,6 @@ def main():
 {items}
 </ul>'''
     (ROOT / "index.html").write_text(page(UI["site"], "", body, "", ("vendor/pako.min.js", "vendor/street-lookup.js", "search.js")))
-
-    # search index: municipalities and postcode localities
-    index = {
-        "m": {bfs: [m["name"], m["ct"], m["url"]] for bfs, m in munis.items()},
-        "p": [[plz, name, bfs] for plz, name, bfs in places],
-    }
-    (ROOT / "search-index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
 
     # old URL of the first version
     (ROOT / "zurich").mkdir()
