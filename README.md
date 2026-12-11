@@ -1,7 +1,6 @@
 # Holidays in Switzerland
 
 Static site (GitHub Pages) listing the public holidays of every Swiss canton and municipality, in English, German, French and Italian.
-Search by municipality, postcode or street runs fully in the browser.
 
 ## Build
 
