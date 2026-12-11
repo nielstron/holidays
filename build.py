@@ -30,7 +30,7 @@ UI = {
     "cantons": {"en": "Cantons", "de": "Kantone", "fr": "Cantons", "it": "Cantoni"},
     "municipalities": {"en": "Municipalities", "de": "Gemeinden", "fr": "Communes", "it": "Comuni"},
     "search": {"en": "Municipality, postcode or street", "de": "Gemeinde, PLZ oder Strasse", "fr": "Commune, NPA ou rue", "it": "Comune, NPA o via"},
-    "customary": {"en": "Show customary holidays", "de": "Übliche Feiertage anzeigen", "fr": "Afficher les jours fériés usuels", "it": "Mostra i giorni festivi usuali"},
+    "customary": {"en": "Customary holidays", "de": "Übliche Feiertage", "fr": "Jours fériés usuels", "it": "Festività usuali"},
     "local": {"en": "Some municipalities have additional holidays.", "de": "Einige Gemeinden haben zusätzliche Feiertage.",
               "fr": "Certaines communes ont des jours fériés supplémentaires.", "it": "Alcuni comuni hanno giorni festivi supplementari."},
     "date": {"en": "Date", "de": "Datum", "fr": "Date", "it": "Data"},
@@ -142,7 +142,7 @@ def holidays_for(hol, ct, bfs=None):
 
 # ---- html ----
 
-def page(title, crumbs, body, prefix, scripts=()):
+def page(title, crumbs, body, prefix, scripts=(), toggle=False):
     title_attrs = " ".join(f'data-title-{l}="{html.escape(title[l])}"' for l in LANGS)
     js = "".join(f'<script src="{prefix}{s}"></script>\n' for s in ("site.js", *scripts))
     return f'''<!DOCTYPE html>
@@ -156,7 +156,7 @@ def page(title, crumbs, body, prefix, scripts=()):
 <table width="100%">
   <tr>
     <td>{crumbs}</td>
-    <td align="right"><select id="lang" aria-label="Language"><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="it">Italiano</option></select></td>
+    <td align="right"><table cellpadding="3" cellspacing="0"><tr>{customary_toggle() if toggle else ""}<td><select id="lang" aria-label="Language"><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="it">Italiano</option></select></td></tr></table></td>
   </tr>
 </table>
 
@@ -198,9 +198,12 @@ def columns(items, per_column=30):
     return side_by_side(["<ul>\n" + "\n".join(c) + "\n</ul>" for c in chunks], gap=16)
 
 
+def customary_toggle():
+    return f'<td nowrap bgcolor="{TINT}"><label><input type="checkbox" id="customary"> {t(UI["customary"])}</label></td><td width="8"></td>'
+
+
 def holiday_tables(hs):
-    toggle = f'<table cellpadding="4" cellspacing="0"><tr bgcolor="{TINT}"><td><label><input type="checkbox" id="customary"> {t(UI["customary"])}</label></td></tr></table>\n\n'
-    return toggle + "\n" + side_by_side([year_table(hs, y) for y in YEARS])
+    return side_by_side([year_table(hs, y) for y in YEARS])
 
 
 def main():
@@ -226,7 +229,7 @@ def main():
             body = f'<h1>{t(UI["holidays_in"], m["name"])}</h1>\n\n{holiday_tables(hs)}'
             out = ROOT / m["url"] / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(page(title, crumbs, body, "../../"))
+            out.write_text(page(title, crumbs, body, "../../", toggle=True))
         # canton page
         hs = holidays_for(hol, ct)
         local = any("only" in h for h in c["holidays"])
@@ -236,7 +239,7 @@ def main():
                 + holiday_tables(hs)
                 + f'\n\n<h2>{t(UI["municipalities"])}</h2>\n{columns(items)}')
         (ROOT / ct.lower()).mkdir(exist_ok=True)
-        (ROOT / ct.lower() / "index.html").write_text(page(ct_title, f'<a href="../">{t(ch)}</a>', body, "../"))
+        (ROOT / ct.lower() / "index.html").write_text(page(ct_title, f'<a href="../">{t(ch)}</a>', body, "../", toggle=True))
 
     # home page
     cantons = sorted(hol, key=lambda ct: slug(hol[ct]["name"]["en"]))
