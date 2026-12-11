@@ -1,0 +1,4629 @@
+{
+ "_about": "Holidays per canton. rule: MM-DD | easter+N | easter-N | named rule in build.py. status: law | customary. only: limits a holiday to these municipalities (BFS number: name). Base: OpenHolidays API (ODbL), see tools/draft_from_openholidays.py.",
+ "cantons": {
+  "ZH": {
+   "name": {
+    "en": "Zurich",
+    "de": "Zürich",
+    "fr": "Zurich",
+    "it": "Zurigo"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "customary"
+    },
+    {
+     "name": {
+      "en": "Labour Day",
+      "de": "Tag der Arbeit",
+      "fr": "Fête du Travail",
+      "it": "Festa del lavoro"
+     },
+     "rule": "05-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Knabenschiessen (afternoon)",
+      "de": "Knabenschiessen (Nachmittag)",
+      "fr": "Knabenschiessen (après-midi)",
+      "it": "Knabenschiessen (pomeriggio)"
+     },
+     "rule": "knabenschiessen",
+     "status": "customary",
+     "only": {
+      "261": "Zürich"
+     }
+    },
+    {
+     "name": {
+      "en": "Sechseläuten (afternoon)",
+      "de": "Sechseläuten (Nachmittag)",
+      "fr": "Sechseläuten (après-midi)",
+      "it": "Sechseläuten (pomeriggio)"
+     },
+     "rule": "sechselaeuten",
+     "status": "customary",
+     "only": {
+      "261": "Zürich"
+     }
+    }
+   ]
+  },
+  "BE": {
+   "name": {
+    "en": "Bern",
+    "de": "Bern",
+    "fr": "Berne",
+    "it": "Berna"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "LU": {
+   "name": {
+    "en": "Lucerne",
+    "de": "Luzern",
+    "fr": "Lucerne",
+    "it": "Lucerna"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis",
+      "fr": "Immaculée Conception",
+      "it": "Immacolata Concezione"
+     },
+     "rule": "12-08",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "UR": {
+   "name": {
+    "en": "Uri",
+    "de": "Uri",
+    "fr": "Uri",
+    "it": "Uri"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Epiphany",
+      "de": "Dreikönigstag",
+      "fr": "Épiphanie",
+      "it": "Epifania"
+     },
+     "rule": "01-06",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St Joseph's Day",
+      "de": "Josephstag",
+      "fr": "Saint-Joseph",
+      "it": "San Giuseppe"
+     },
+     "rule": "03-19",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis",
+      "fr": "Immaculée Conception",
+      "it": "Immacolata Concezione"
+     },
+     "rule": "12-08",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "SZ": {
+   "name": {
+    "en": "Schwyz",
+    "de": "Schwyz",
+    "fr": "Schwytz",
+    "it": "Svitto"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Epiphany",
+      "de": "Dreikönigstag",
+      "fr": "Épiphanie",
+      "it": "Epifania"
+     },
+     "rule": "01-06",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St Anthony's Day",
+      "de": "Antoniustag",
+      "fr": "Fête de Saint-Antoine",
+      "it": "Festa di Sant'Antonio"
+     },
+     "rule": "01-17",
+     "status": "law",
+     "only": {
+      "1370": "Rothenthurm"
+     }
+    },
+    {
+     "name": {
+      "en": "Meinrad Day",
+      "de": "Meinradstag",
+      "fr": "Journée de Meinrad",
+      "it": "Giorno di Meinrad"
+     },
+     "rule": "01-21",
+     "status": "law",
+     "only": {
+      "1301": "Einsiedeln"
+     }
+    },
+    {
+     "name": {
+      "en": "Candlemas",
+      "de": "Mariä Lichtmess",
+      "fr": "La Chandeleur",
+      "it": "Candelora"
+     },
+     "rule": "02-02",
+     "status": "law",
+     "only": {
+      "1375": "Unteriberg"
+     }
+    },
+    {
+     "name": {
+      "en": "Agathe's day",
+      "de": "Agathatag",
+      "fr": "Journée de l'Agathe",
+      "it": "Giorno di Sant'Agata"
+     },
+     "rule": "02-05",
+     "status": "law",
+     "only": {
+      "1371": "Sattel"
+     }
+    },
+    {
+     "name": {
+      "en": "St Joseph's Day",
+      "de": "Josephstag",
+      "fr": "Saint-Joseph",
+      "it": "San Giuseppe"
+     },
+     "rule": "03-19",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Saint Sigismund",
+      "de": "Heiliger Sigismund",
+      "fr": "Saint Sigismond",
+      "it": "San Sigismondo"
+     },
+     "rule": "05-01",
+     "status": "law",
+     "only": {
+      "1367": "Muotathal"
+     }
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Angel consecration",
+      "de": "Engelweihe",
+      "fr": "Consécration des anges",
+      "it": "Consacrazione dell'angelo"
+     },
+     "rule": "09-14",
+     "status": "law",
+     "only": {
+      "1301": "Einsiedeln"
+     }
+    },
+    {
+     "name": {
+      "en": "St Gallus' Day",
+      "de": "Gallustag",
+      "fr": "Journée de Gallus",
+      "it": "Giorno di Gallus"
+     },
+     "rule": "10-16",
+     "status": "law",
+     "only": {
+      "1366": "Morschach"
+     }
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St Martin's Day",
+      "de": "Martinstag",
+      "fr": "Journée de la Saint-Martin",
+      "it": "Giorno di San Martino"
+     },
+     "rule": "11-11",
+     "status": "law",
+     "only": {
+      "1372": "Schwyz"
+     }
+    },
+    {
+     "name": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis",
+      "fr": "Immaculée Conception",
+      "it": "Immacolata Concezione"
+     },
+     "rule": "12-08",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "OW": {
+   "name": {
+    "en": "Obwalden",
+    "de": "Obwalden",
+    "fr": "Obwald",
+    "it": "Obvaldo"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St Benedict",
+      "de": "Heiliger Benedikt",
+      "fr": "Saint Benoît",
+      "it": "San Benedetto"
+     },
+     "rule": "03-21",
+     "status": "law",
+     "only": {
+      "1402": "Engelberg"
+     }
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Saint Nicholas of Flüe Day",
+      "de": "Bruder-Klausen-Fest",
+      "fr": "Fête de Saint-Nicolas-de-Flüe",
+      "it": "Festa di san Nicola di Flüe"
+     },
+     "rule": "09-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis",
+      "fr": "Immaculée Conception",
+      "it": "Immacolata Concezione"
+     },
+     "rule": "12-08",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "NW": {
+   "name": {
+    "en": "Nidwalden",
+    "de": "Nidwalden",
+    "fr": "Nidwald",
+    "it": "Nidvaldo"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St Joseph's Day",
+      "de": "Josephstag",
+      "fr": "Saint-Joseph",
+      "it": "San Giuseppe"
+     },
+     "rule": "03-19",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis",
+      "fr": "Immaculée Conception",
+      "it": "Immacolata Concezione"
+     },
+     "rule": "12-08",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "GL": {
+   "name": {
+    "en": "Glarus",
+    "de": "Glarus",
+    "fr": "Glaris",
+    "it": "Glarona"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Näfels Ride",
+      "de": "Näfelser Fahrt",
+      "fr": "Fahrtsfest",
+      "it": "Fahrtsfest"
+     },
+     "rule": "naefelser_fahrt",
+     "status": "law"
+    }
+   ]
+  },
+  "ZG": {
+   "name": {
+    "en": "Zug",
+    "de": "Zug",
+    "fr": "Zoug",
+    "it": "Zugo"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis",
+      "fr": "Immaculée Conception",
+      "it": "Immacolata Concezione"
+     },
+     "rule": "12-08",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "FR": {
+   "name": {
+    "en": "Fribourg",
+    "de": "Freiburg",
+    "fr": "Fribourg",
+    "it": "Friburgo"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law",
+     "only": {
+      "2258": "Fräschels",
+      "2261": "Greng",
+      "2265": "Kerzers",
+      "2271": "Meyriez",
+      "2274": "Muntelier",
+      "2275": "Murten",
+      "2276": "Ried bei Kerzers",
+      "2284": "Mont-Vully"
+     }
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis",
+      "fr": "Immaculée Conception",
+      "it": "Immacolata Concezione"
+     },
+     "rule": "12-08",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "SO": {
+   "name": {
+    "en": "Solothurn",
+    "de": "Solothurn",
+    "fr": "Soleure",
+    "it": "Soletta"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St Anthony's Day",
+      "de": "Antoniustag",
+      "fr": "Fête de Saint-Antoine",
+      "it": "Festa di Sant'Antonio"
+     },
+     "rule": "01-17",
+     "status": "law",
+     "only": {
+      "2421": "Aedermannsdorf"
+     }
+    },
+    {
+     "name": {
+      "en": "Labour Day",
+      "de": "Tag der Arbeit",
+      "fr": "Fête du Travail",
+      "it": "Festa del lavoro"
+     },
+     "rule": "05-01",
+     "status": "law",
+     "only": {
+      "2401": "Egerkingen",
+      "2402": "Härkingen",
+      "2403": "Kestenholz",
+      "2404": "Neuendorf",
+      "2405": "Niederbuchsiten",
+      "2406": "Oberbuchsiten",
+      "2407": "Oensingen",
+      "2408": "Wolfwil",
+      "2421": "Aedermannsdorf",
+      "2422": "Balsthal",
+      "2424": "Herbetswil",
+      "2425": "Holderbank (SO)",
+      "2426": "Laupersdorf",
+      "2427": "Matzendorf",
+      "2428": "Mümliswil-Ramiswil",
+      "2430": "Welschenrohr-Gänsbrunnen",
+      "2445": "Biezwil",
+      "2455": "Lüterkofen-Ichertswil",
+      "2457": "Messen",
+      "2461": "Schnottwil",
+      "2463": "Unterramsern",
+      "2464": "Lüsslingen-Nennigkofen",
+      "2465": "Buchegg",
+      "2471": "Bättwil",
+      "2472": "Büren (SO)",
+      "2473": "Dornach",
+      "2474": "Gempen",
+      "2475": "Hochwald",
+      "2476": "Hofstetten-Flüh",
+      "2477": "Metzerlen-Mariastein",
+      "2478": "Nuglar-St. Pantaleon",
+      "2479": "Rodersdorf",
+      "2480": "Seewen",
+      "2481": "Witterswil",
+      "2491": "Hauenstein-Ifenthal",
+      "2492": "Kienberg",
+      "2493": "Lostorf",
+      "2495": "Niedergösgen",
+      "2497": "Obergösgen",
+      "2499": "Stüsslingen",
+      "2500": "Trimbach",
+      "2501": "Winznau",
+      "2502": "Wisen (SO)",
+      "2503": "Erlinsbach (SO)",
+      "2511": "Aeschi (SO)",
+      "2513": "Biberist",
+      "2514": "Bolken",
+      "2516": "Deitingen",
+      "2517": "Derendingen",
+      "2518": "Etziken",
+      "2519": "Gerlafingen",
+      "2523": "Horriwil",
+      "2524": "Hüniken",
+      "2525": "Kriegstetten",
+      "2526": "Lohn-Ammannsegg",
+      "2527": "Luterbach",
+      "2528": "Obergerlafingen",
+      "2530": "Recherswil",
+      "2532": "Subingen",
+      "2534": "Zuchwil",
+      "2535": "Drei Höfe",
+      "2541": "Balm bei Günsberg",
+      "2542": "Bellach",
+      "2543": "Bettlach",
+      "2544": "Feldbrunnen-St. Niklaus",
+      "2545": "Flumenthal",
+      "2546": "Grenchen",
+      "2547": "Günsberg",
+      "2548": "Hubersdorf",
+      "2549": "Kammersrohr",
+      "2550": "Langendorf",
+      "2551": "Lommiswil",
+      "2553": "Oberdorf (SO)",
+      "2554": "Riedholz",
+      "2555": "Rüttenen",
+      "2556": "Selzach",
+      "2571": "Boningen",
+      "2572": "Däniken",
+      "2573": "Dulliken",
+      "2574": "Eppenberg-Wöschnau",
+      "2575": "Fulenbach",
+      "2576": "Gretzenbach",
+      "2578": "Gunzgen",
+      "2579": "Hägendorf",
+      "2580": "Kappel (SO)",
+      "2581": "Olten",
+      "2582": "Rickenbach (SO)",
+      "2583": "Schönenwerd",
+      "2584": "Starrkirch-Wil",
+      "2585": "Walterswil (SO)",
+      "2586": "Wangen bei Olten",
+      "2601": "Solothurn",
+      "2611": "Bärschwil",
+      "2612": "Beinwil (SO)",
+      "2613": "Breitenbach",
+      "2614": "Büsserach",
+      "2615": "Erschwil",
+      "2616": "Fehren",
+      "2617": "Grindel",
+      "2618": "Himmelried",
+      "2619": "Kleinlützel",
+      "2620": "Meltingen",
+      "2621": "Nunningen",
+      "2622": "Zullwil"
+     }
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law",
+     "only": {
+      "2401": "Egerkingen",
+      "2402": "Härkingen",
+      "2403": "Kestenholz",
+      "2404": "Neuendorf",
+      "2405": "Niederbuchsiten",
+      "2406": "Oberbuchsiten",
+      "2407": "Oensingen",
+      "2408": "Wolfwil",
+      "2421": "Aedermannsdorf",
+      "2422": "Balsthal",
+      "2424": "Herbetswil",
+      "2425": "Holderbank (SO)",
+      "2426": "Laupersdorf",
+      "2427": "Matzendorf",
+      "2428": "Mümliswil-Ramiswil",
+      "2430": "Welschenrohr-Gänsbrunnen",
+      "2471": "Bättwil",
+      "2472": "Büren (SO)",
+      "2473": "Dornach",
+      "2474": "Gempen",
+      "2475": "Hochwald",
+      "2476": "Hofstetten-Flüh",
+      "2477": "Metzerlen-Mariastein",
+      "2478": "Nuglar-St. Pantaleon",
+      "2479": "Rodersdorf",
+      "2480": "Seewen",
+      "2481": "Witterswil",
+      "2491": "Hauenstein-Ifenthal",
+      "2492": "Kienberg",
+      "2493": "Lostorf",
+      "2495": "Niedergösgen",
+      "2497": "Obergösgen",
+      "2499": "Stüsslingen",
+      "2500": "Trimbach",
+      "2501": "Winznau",
+      "2502": "Wisen (SO)",
+      "2503": "Erlinsbach (SO)",
+      "2511": "Aeschi (SO)",
+      "2513": "Biberist",
+      "2514": "Bolken",
+      "2516": "Deitingen",
+      "2517": "Derendingen",
+      "2518": "Etziken",
+      "2519": "Gerlafingen",
+      "2523": "Horriwil",
+      "2524": "Hüniken",
+      "2525": "Kriegstetten",
+      "2526": "Lohn-Ammannsegg",
+      "2527": "Luterbach",
+      "2528": "Obergerlafingen",
+      "2530": "Recherswil",
+      "2532": "Subingen",
+      "2534": "Zuchwil",
+      "2535": "Drei Höfe",
+      "2541": "Balm bei Günsberg",
+      "2542": "Bellach",
+      "2543": "Bettlach",
+      "2544": "Feldbrunnen-St. Niklaus",
+      "2545": "Flumenthal",
+      "2546": "Grenchen",
+      "2547": "Günsberg",
+      "2548": "Hubersdorf",
+      "2549": "Kammersrohr",
+      "2550": "Langendorf",
+      "2551": "Lommiswil",
+      "2553": "Oberdorf (SO)",
+      "2554": "Riedholz",
+      "2555": "Rüttenen",
+      "2556": "Selzach",
+      "2571": "Boningen",
+      "2572": "Däniken",
+      "2573": "Dulliken",
+      "2574": "Eppenberg-Wöschnau",
+      "2575": "Fulenbach",
+      "2576": "Gretzenbach",
+      "2578": "Gunzgen",
+      "2579": "Hägendorf",
+      "2580": "Kappel (SO)",
+      "2581": "Olten",
+      "2582": "Rickenbach (SO)",
+      "2583": "Schönenwerd",
+      "2584": "Starrkirch-Wil",
+      "2585": "Walterswil (SO)",
+      "2586": "Wangen bei Olten",
+      "2601": "Solothurn",
+      "2611": "Bärschwil",
+      "2612": "Beinwil (SO)",
+      "2613": "Breitenbach",
+      "2614": "Büsserach",
+      "2615": "Erschwil",
+      "2616": "Fehren",
+      "2617": "Grindel",
+      "2618": "Himmelried",
+      "2619": "Kleinlützel",
+      "2620": "Meltingen",
+      "2621": "Nunningen",
+      "2622": "Zullwil"
+     }
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law",
+     "only": {
+      "2401": "Egerkingen",
+      "2402": "Härkingen",
+      "2403": "Kestenholz",
+      "2404": "Neuendorf",
+      "2405": "Niederbuchsiten",
+      "2406": "Oberbuchsiten",
+      "2407": "Oensingen",
+      "2408": "Wolfwil",
+      "2421": "Aedermannsdorf",
+      "2422": "Balsthal",
+      "2424": "Herbetswil",
+      "2425": "Holderbank (SO)",
+      "2426": "Laupersdorf",
+      "2427": "Matzendorf",
+      "2428": "Mümliswil-Ramiswil",
+      "2430": "Welschenrohr-Gänsbrunnen",
+      "2471": "Bättwil",
+      "2472": "Büren (SO)",
+      "2473": "Dornach",
+      "2474": "Gempen",
+      "2475": "Hochwald",
+      "2476": "Hofstetten-Flüh",
+      "2477": "Metzerlen-Mariastein",
+      "2478": "Nuglar-St. Pantaleon",
+      "2479": "Rodersdorf",
+      "2480": "Seewen",
+      "2481": "Witterswil",
+      "2491": "Hauenstein-Ifenthal",
+      "2492": "Kienberg",
+      "2493": "Lostorf",
+      "2495": "Niedergösgen",
+      "2497": "Obergösgen",
+      "2499": "Stüsslingen",
+      "2500": "Trimbach",
+      "2501": "Winznau",
+      "2502": "Wisen (SO)",
+      "2503": "Erlinsbach (SO)",
+      "2511": "Aeschi (SO)",
+      "2513": "Biberist",
+      "2514": "Bolken",
+      "2516": "Deitingen",
+      "2517": "Derendingen",
+      "2518": "Etziken",
+      "2519": "Gerlafingen",
+      "2523": "Horriwil",
+      "2524": "Hüniken",
+      "2525": "Kriegstetten",
+      "2526": "Lohn-Ammannsegg",
+      "2527": "Luterbach",
+      "2528": "Obergerlafingen",
+      "2530": "Recherswil",
+      "2532": "Subingen",
+      "2534": "Zuchwil",
+      "2535": "Drei Höfe",
+      "2541": "Balm bei Günsberg",
+      "2542": "Bellach",
+      "2543": "Bettlach",
+      "2544": "Feldbrunnen-St. Niklaus",
+      "2545": "Flumenthal",
+      "2546": "Grenchen",
+      "2547": "Günsberg",
+      "2548": "Hubersdorf",
+      "2549": "Kammersrohr",
+      "2550": "Langendorf",
+      "2551": "Lommiswil",
+      "2553": "Oberdorf (SO)",
+      "2554": "Riedholz",
+      "2555": "Rüttenen",
+      "2556": "Selzach",
+      "2571": "Boningen",
+      "2572": "Däniken",
+      "2573": "Dulliken",
+      "2574": "Eppenberg-Wöschnau",
+      "2575": "Fulenbach",
+      "2576": "Gretzenbach",
+      "2578": "Gunzgen",
+      "2579": "Hägendorf",
+      "2580": "Kappel (SO)",
+      "2581": "Olten",
+      "2582": "Rickenbach (SO)",
+      "2583": "Schönenwerd",
+      "2584": "Starrkirch-Wil",
+      "2585": "Walterswil (SO)",
+      "2586": "Wangen bei Olten",
+      "2601": "Solothurn",
+      "2611": "Bärschwil",
+      "2612": "Beinwil (SO)",
+      "2613": "Breitenbach",
+      "2614": "Büsserach",
+      "2615": "Erschwil",
+      "2616": "Fehren",
+      "2617": "Grindel",
+      "2618": "Himmelried",
+      "2619": "Kleinlützel",
+      "2620": "Meltingen",
+      "2621": "Nunningen",
+      "2622": "Zullwil"
+     }
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law",
+     "only": {
+      "2401": "Egerkingen",
+      "2402": "Härkingen",
+      "2403": "Kestenholz",
+      "2404": "Neuendorf",
+      "2405": "Niederbuchsiten",
+      "2406": "Oberbuchsiten",
+      "2407": "Oensingen",
+      "2408": "Wolfwil",
+      "2421": "Aedermannsdorf",
+      "2422": "Balsthal",
+      "2424": "Herbetswil",
+      "2425": "Holderbank (SO)",
+      "2426": "Laupersdorf",
+      "2427": "Matzendorf",
+      "2428": "Mümliswil-Ramiswil",
+      "2430": "Welschenrohr-Gänsbrunnen",
+      "2471": "Bättwil",
+      "2472": "Büren (SO)",
+      "2473": "Dornach",
+      "2474": "Gempen",
+      "2475": "Hochwald",
+      "2476": "Hofstetten-Flüh",
+      "2477": "Metzerlen-Mariastein",
+      "2478": "Nuglar-St. Pantaleon",
+      "2479": "Rodersdorf",
+      "2480": "Seewen",
+      "2481": "Witterswil",
+      "2491": "Hauenstein-Ifenthal",
+      "2492": "Kienberg",
+      "2493": "Lostorf",
+      "2495": "Niedergösgen",
+      "2497": "Obergösgen",
+      "2499": "Stüsslingen",
+      "2500": "Trimbach",
+      "2501": "Winznau",
+      "2502": "Wisen (SO)",
+      "2503": "Erlinsbach (SO)",
+      "2511": "Aeschi (SO)",
+      "2513": "Biberist",
+      "2514": "Bolken",
+      "2516": "Deitingen",
+      "2517": "Derendingen",
+      "2518": "Etziken",
+      "2519": "Gerlafingen",
+      "2523": "Horriwil",
+      "2524": "Hüniken",
+      "2525": "Kriegstetten",
+      "2526": "Lohn-Ammannsegg",
+      "2527": "Luterbach",
+      "2528": "Obergerlafingen",
+      "2530": "Recherswil",
+      "2532": "Subingen",
+      "2534": "Zuchwil",
+      "2535": "Drei Höfe",
+      "2541": "Balm bei Günsberg",
+      "2542": "Bellach",
+      "2543": "Bettlach",
+      "2544": "Feldbrunnen-St. Niklaus",
+      "2545": "Flumenthal",
+      "2546": "Grenchen",
+      "2547": "Günsberg",
+      "2548": "Hubersdorf",
+      "2549": "Kammersrohr",
+      "2550": "Langendorf",
+      "2551": "Lommiswil",
+      "2553": "Oberdorf (SO)",
+      "2554": "Riedholz",
+      "2555": "Rüttenen",
+      "2556": "Selzach",
+      "2571": "Boningen",
+      "2572": "Däniken",
+      "2573": "Dulliken",
+      "2574": "Eppenberg-Wöschnau",
+      "2575": "Fulenbach",
+      "2576": "Gretzenbach",
+      "2578": "Gunzgen",
+      "2579": "Hägendorf",
+      "2580": "Kappel (SO)",
+      "2581": "Olten",
+      "2582": "Rickenbach (SO)",
+      "2583": "Schönenwerd",
+      "2584": "Starrkirch-Wil",
+      "2585": "Walterswil (SO)",
+      "2586": "Wangen bei Olten",
+      "2601": "Solothurn",
+      "2611": "Bärschwil",
+      "2612": "Beinwil (SO)",
+      "2613": "Breitenbach",
+      "2614": "Büsserach",
+      "2615": "Erschwil",
+      "2616": "Fehren",
+      "2617": "Grindel",
+      "2618": "Himmelried",
+      "2619": "Kleinlützel",
+      "2620": "Meltingen",
+      "2621": "Nunningen",
+      "2622": "Zullwil"
+     }
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "BS": {
+   "name": {
+    "en": "Basel-Stadt",
+    "de": "Basel-Stadt",
+    "fr": "Bâle-Ville",
+    "it": "Basilea Città"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Labour Day",
+      "de": "Tag der Arbeit",
+      "fr": "Fête du Travail",
+      "it": "Festa del lavoro"
+     },
+     "rule": "05-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "BL": {
+   "name": {
+    "en": "Basel-Landschaft",
+    "de": "Basel-Landschaft",
+    "fr": "Bâle-Campagne",
+    "it": "Basilea Campagna"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Labour Day",
+      "de": "Tag der Arbeit",
+      "fr": "Fête du Travail",
+      "it": "Festa del lavoro"
+     },
+     "rule": "05-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "SH": {
+   "name": {
+    "en": "Schaffhausen",
+    "de": "Schaffhausen",
+    "fr": "Schaffhouse",
+    "it": "Sciaffusa"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Labour Day",
+      "de": "Tag der Arbeit",
+      "fr": "Fête du Travail",
+      "it": "Festa del lavoro"
+     },
+     "rule": "05-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "AR": {
+   "name": {
+    "en": "Appenzell Ausserrhoden",
+    "de": "Appenzell Ausserrhoden",
+    "fr": "Appenzell Rhodes-Extérieures",
+    "it": "Appenzello Esterno"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "AI": {
+   "name": {
+    "en": "Appenzell Innerrhoden",
+    "de": "Appenzell Innerrhoden",
+    "fr": "Appenzell Rhodes-Intérieures",
+    "it": "Appenzello Interno"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Mauritius Day",
+      "de": "Mauritiustag",
+      "fr": "Saint Maurice",
+      "it": "San Maurizio"
+     },
+     "rule": "09-22",
+     "status": "law",
+     "only": {
+      "3101": "Appenzell",
+      "3102": "Gonten",
+      "3104": "Schlatt-Haslen",
+      "3112": "Schwende-Rüte"
+     }
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis",
+      "fr": "Immaculée Conception",
+      "it": "Immacolata Concezione"
+     },
+     "rule": "12-08",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "SG": {
+   "name": {
+    "en": "St. Gallen",
+    "de": "St. Gallen",
+    "fr": "Saint-Gall",
+    "it": "San Gallo"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "GR": {
+   "name": {
+    "en": "Graubünden",
+    "de": "Graubünden",
+    "fr": "Grisons",
+    "it": "Grigioni"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "AG": {
+   "name": {
+    "en": "Aargau",
+    "de": "Aargau",
+    "fr": "Argovie",
+    "it": "Argovia"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law",
+     "only": {
+      "4001": "Aarau",
+      "4002": "Biberstein",
+      "4003": "Buchs (AG)",
+      "4004": "Densbüren",
+      "4005": "Erlinsbach (AG)",
+      "4006": "Gränichen",
+      "4007": "Hirschthal",
+      "4008": "Küttigen",
+      "4009": "Muhen",
+      "4010": "Oberentfelden",
+      "4012": "Suhr",
+      "4013": "Unterentfelden",
+      "4023": "Bergdietikon",
+      "4091": "Auenstein",
+      "4092": "Birr",
+      "4093": "Birrhard",
+      "4095": "Brugg",
+      "4099": "Habsburg",
+      "4100": "Hausen (AG)",
+      "4104": "Lupfig",
+      "4105": "Mandach",
+      "4106": "Mönthal",
+      "4107": "Mülligen",
+      "4110": "Remigen",
+      "4111": "Riniken",
+      "4112": "Rüfenach",
+      "4117": "Thalheim (AG)",
+      "4120": "Veltheim (AG)",
+      "4121": "Villigen",
+      "4123": "Windisch",
+      "4124": "Bözberg",
+      "4125": "Schinznach",
+      "4131": "Beinwil am See",
+      "4132": "Birrwil",
+      "4134": "Dürrenäsch",
+      "4135": "Gontenschwil",
+      "4136": "Holziken",
+      "4137": "Leimbach (AG)",
+      "4138": "Leutwil",
+      "4139": "Menziken",
+      "4140": "Oberkulm",
+      "4141": "Reinach (AG)",
+      "4142": "Schlossrued",
+      "4143": "Schmiedrued",
+      "4144": "Schöftland",
+      "4145": "Teufenthal (AG)",
+      "4146": "Unterkulm",
+      "4147": "Zetzwil",
+      "4191": "Ammerswil",
+      "4192": "Boniswil",
+      "4193": "Brunegg",
+      "4194": "Dintikon",
+      "4195": "Egliswil",
+      "4196": "Fahrwangen",
+      "4197": "Hallwil",
+      "4198": "Hendschiken",
+      "4199": "Holderbank (AG)",
+      "4200": "Hunzenschwil",
+      "4201": "Lenzburg",
+      "4202": "Meisterschwanden",
+      "4203": "Möriken-Wildegg",
+      "4204": "Niederlenz",
+      "4205": "Othmarsingen",
+      "4206": "Rupperswil",
+      "4207": "Schafisheim",
+      "4208": "Seengen",
+      "4209": "Seon",
+      "4210": "Staufen",
+      "4271": "Aarburg",
+      "4273": "Bottenwil",
+      "4274": "Brittnau",
+      "4275": "Kirchleerau",
+      "4276": "Kölliken",
+      "4277": "Moosleerau",
+      "4279": "Murgenthal",
+      "4280": "Oftringen",
+      "4281": "Reitnau",
+      "4282": "Rothrist",
+      "4283": "Safenwil",
+      "4284": "Staffelbach",
+      "4285": "Strengelbach",
+      "4286": "Uerkheim",
+      "4287": "Vordemwald",
+      "4288": "Wiliberg",
+      "4289": "Zofingen",
+      "4303": "Böttstein",
+      "4304": "Döttingen",
+      "4305": "Endingen",
+      "4306": "Fisibach",
+      "4307": "Full-Reuenthal",
+      "4309": "Klingnau",
+      "4310": "Koblenz",
+      "4311": "Leibstadt",
+      "4312": "Lengnau (AG)",
+      "4313": "Leuggern",
+      "4314": "Mellikon",
+      "4318": "Schneisingen",
+      "4319": "Siglistorf",
+      "4320": "Tegerfelden",
+      "4324": "Zurzach"
+     }
+    },
+    {
+     "name": {
+      "en": "Labour Day",
+      "de": "Tag der Arbeit",
+      "fr": "Fête du Travail",
+      "it": "Festa del lavoro"
+     },
+     "rule": "05-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law",
+     "only": {
+      "4061": "Arni (AG)",
+      "4062": "Berikon",
+      "4063": "Bremgarten (AG)",
+      "4064": "Büttikon",
+      "4065": "Dottikon",
+      "4066": "Eggenwil",
+      "4067": "Fischbach-Göslikon",
+      "4068": "Hägglingen",
+      "4071": "Jonen",
+      "4072": "Niederwil (AG)",
+      "4073": "Oberlunkhofen",
+      "4074": "Oberwil-Lieli",
+      "4075": "Rudolfstetten-Friedlisberg",
+      "4076": "Sarmenstorf",
+      "4077": "Tägerig",
+      "4078": "Uezwil",
+      "4079": "Unterlunkhofen",
+      "4080": "Villmergen",
+      "4081": "Widen",
+      "4082": "Wohlen (AG)",
+      "4083": "Zufikon",
+      "4084": "Islisberg",
+      "4161": "Eiken",
+      "4163": "Frick",
+      "4164": "Gansingen",
+      "4165": "Gipf-Oberfrick",
+      "4169": "Kaisten",
+      "4170": "Laufenburg",
+      "4172": "Münchwilen (AG)",
+      "4173": "Oberhof",
+      "4175": "Oeschgen",
+      "4176": "Schwaderloch",
+      "4177": "Sisseln",
+      "4181": "Wittnau",
+      "4182": "Wölflinswil",
+      "4183": "Zeihen",
+      "4184": "Mettauertal",
+      "4185": "Böztal",
+      "4186": "Herznach-Ueken",
+      "4221": "Abtwil",
+      "4222": "Aristau",
+      "4223": "Auw",
+      "4224": "Beinwil (Freiamt)",
+      "4226": "Besenbüren",
+      "4227": "Bettwil",
+      "4228": "Boswil",
+      "4229": "Bünzen",
+      "4230": "Buttwil",
+      "4231": "Dietwil",
+      "4232": "Geltwil",
+      "4233": "Kallern",
+      "4234": "Merenschwand",
+      "4235": "Mühlau",
+      "4236": "Muri (AG)",
+      "4237": "Oberrüti",
+      "4238": "Rottenschwil",
+      "4239": "Sins",
+      "4240": "Waltenschwil",
+      "4251": "Hellikon",
+      "4255": "Mumpf",
+      "4256": "Obermumpf",
+      "4259": "Schupfart",
+      "4260": "Stein (AG)",
+      "4262": "Wegenstetten"
+     }
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law",
+     "only": {
+      "4061": "Arni (AG)",
+      "4062": "Berikon",
+      "4063": "Bremgarten (AG)",
+      "4064": "Büttikon",
+      "4065": "Dottikon",
+      "4066": "Eggenwil",
+      "4067": "Fischbach-Göslikon",
+      "4068": "Hägglingen",
+      "4071": "Jonen",
+      "4072": "Niederwil (AG)",
+      "4073": "Oberlunkhofen",
+      "4074": "Oberwil-Lieli",
+      "4075": "Rudolfstetten-Friedlisberg",
+      "4076": "Sarmenstorf",
+      "4077": "Tägerig",
+      "4078": "Uezwil",
+      "4079": "Unterlunkhofen",
+      "4080": "Villmergen",
+      "4081": "Widen",
+      "4082": "Wohlen (AG)",
+      "4083": "Zufikon",
+      "4084": "Islisberg",
+      "4161": "Eiken",
+      "4163": "Frick",
+      "4164": "Gansingen",
+      "4165": "Gipf-Oberfrick",
+      "4169": "Kaisten",
+      "4170": "Laufenburg",
+      "4172": "Münchwilen (AG)",
+      "4173": "Oberhof",
+      "4175": "Oeschgen",
+      "4176": "Schwaderloch",
+      "4177": "Sisseln",
+      "4181": "Wittnau",
+      "4182": "Wölflinswil",
+      "4183": "Zeihen",
+      "4184": "Mettauertal",
+      "4185": "Böztal",
+      "4186": "Herznach-Ueken",
+      "4221": "Abtwil",
+      "4222": "Aristau",
+      "4223": "Auw",
+      "4224": "Beinwil (Freiamt)",
+      "4226": "Besenbüren",
+      "4227": "Bettwil",
+      "4228": "Boswil",
+      "4229": "Bünzen",
+      "4230": "Buttwil",
+      "4231": "Dietwil",
+      "4232": "Geltwil",
+      "4233": "Kallern",
+      "4234": "Merenschwand",
+      "4235": "Mühlau",
+      "4236": "Muri (AG)",
+      "4237": "Oberrüti",
+      "4238": "Rottenschwil",
+      "4239": "Sins",
+      "4240": "Waltenschwil",
+      "4251": "Hellikon",
+      "4252": "Kaiseraugst",
+      "4253": "Magden",
+      "4254": "Möhlin",
+      "4255": "Mumpf",
+      "4256": "Obermumpf",
+      "4257": "Olsberg",
+      "4258": "Rheinfelden",
+      "4259": "Schupfart",
+      "4260": "Stein (AG)",
+      "4261": "Wallbach",
+      "4262": "Wegenstetten",
+      "4263": "Zeiningen",
+      "4264": "Zuzgen",
+      "4303": "Böttstein",
+      "4304": "Döttingen",
+      "4305": "Endingen",
+      "4306": "Fisibach",
+      "4307": "Full-Reuenthal",
+      "4309": "Klingnau",
+      "4310": "Koblenz",
+      "4311": "Leibstadt",
+      "4312": "Lengnau (AG)",
+      "4313": "Leuggern",
+      "4314": "Mellikon",
+      "4318": "Schneisingen",
+      "4319": "Siglistorf",
+      "4320": "Tegerfelden",
+      "4324": "Zurzach"
+     }
+    },
+    {
+     "name": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis",
+      "fr": "Immaculée Conception",
+      "it": "Immacolata Concezione"
+     },
+     "rule": "12-08",
+     "status": "law",
+     "only": {
+      "4161": "Eiken",
+      "4163": "Frick",
+      "4164": "Gansingen",
+      "4165": "Gipf-Oberfrick",
+      "4169": "Kaisten",
+      "4170": "Laufenburg",
+      "4172": "Münchwilen (AG)",
+      "4173": "Oberhof",
+      "4175": "Oeschgen",
+      "4176": "Schwaderloch",
+      "4177": "Sisseln",
+      "4181": "Wittnau",
+      "4182": "Wölflinswil",
+      "4183": "Zeihen",
+      "4184": "Mettauertal",
+      "4185": "Böztal",
+      "4186": "Herznach-Ueken",
+      "4221": "Abtwil",
+      "4222": "Aristau",
+      "4223": "Auw",
+      "4224": "Beinwil (Freiamt)",
+      "4226": "Besenbüren",
+      "4227": "Bettwil",
+      "4228": "Boswil",
+      "4229": "Bünzen",
+      "4230": "Buttwil",
+      "4231": "Dietwil",
+      "4232": "Geltwil",
+      "4233": "Kallern",
+      "4234": "Merenschwand",
+      "4235": "Mühlau",
+      "4236": "Muri (AG)",
+      "4237": "Oberrüti",
+      "4238": "Rottenschwil",
+      "4239": "Sins",
+      "4240": "Waltenschwil",
+      "4255": "Mumpf",
+      "4256": "Obermumpf",
+      "4259": "Schupfart",
+      "4260": "Stein (AG)",
+      "4262": "Wegenstetten"
+     }
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law",
+     "only": {
+      "4001": "Aarau",
+      "4002": "Biberstein",
+      "4003": "Buchs (AG)",
+      "4004": "Densbüren",
+      "4005": "Erlinsbach (AG)",
+      "4006": "Gränichen",
+      "4007": "Hirschthal",
+      "4008": "Küttigen",
+      "4009": "Muhen",
+      "4010": "Oberentfelden",
+      "4012": "Suhr",
+      "4013": "Unterentfelden",
+      "4021": "Baden",
+      "4022": "Bellikon",
+      "4023": "Bergdietikon",
+      "4024": "Birmenstorf (AG)",
+      "4026": "Ennetbaden",
+      "4027": "Fislisbach",
+      "4028": "Freienwil",
+      "4029": "Gebenstorf",
+      "4030": "Killwangen",
+      "4031": "Künten",
+      "4032": "Mägenwil",
+      "4033": "Mellingen",
+      "4034": "Neuenhof",
+      "4035": "Niederrohrdorf",
+      "4037": "Oberrohrdorf",
+      "4038": "Obersiggenthal",
+      "4039": "Remetschwil",
+      "4040": "Spreitenbach",
+      "4041": "Stetten (AG)",
+      "4044": "Untersiggenthal",
+      "4045": "Wettingen",
+      "4046": "Wohlenschwil",
+      "4047": "Würenlingen",
+      "4048": "Würenlos",
+      "4049": "Ehrendingen",
+      "4061": "Arni (AG)",
+      "4062": "Berikon",
+      "4063": "Bremgarten (AG)",
+      "4064": "Büttikon",
+      "4065": "Dottikon",
+      "4066": "Eggenwil",
+      "4067": "Fischbach-Göslikon",
+      "4068": "Hägglingen",
+      "4071": "Jonen",
+      "4072": "Niederwil (AG)",
+      "4073": "Oberlunkhofen",
+      "4074": "Oberwil-Lieli",
+      "4075": "Rudolfstetten-Friedlisberg",
+      "4076": "Sarmenstorf",
+      "4077": "Tägerig",
+      "4078": "Uezwil",
+      "4079": "Unterlunkhofen",
+      "4080": "Villmergen",
+      "4081": "Widen",
+      "4082": "Wohlen (AG)",
+      "4083": "Zufikon",
+      "4084": "Islisberg",
+      "4091": "Auenstein",
+      "4092": "Birr",
+      "4093": "Birrhard",
+      "4095": "Brugg",
+      "4099": "Habsburg",
+      "4100": "Hausen (AG)",
+      "4104": "Lupfig",
+      "4105": "Mandach",
+      "4106": "Mönthal",
+      "4107": "Mülligen",
+      "4110": "Remigen",
+      "4111": "Riniken",
+      "4112": "Rüfenach",
+      "4117": "Thalheim (AG)",
+      "4120": "Veltheim (AG)",
+      "4121": "Villigen",
+      "4123": "Windisch",
+      "4124": "Bözberg",
+      "4125": "Schinznach",
+      "4131": "Beinwil am See",
+      "4132": "Birrwil",
+      "4134": "Dürrenäsch",
+      "4135": "Gontenschwil",
+      "4136": "Holziken",
+      "4137": "Leimbach (AG)",
+      "4138": "Leutwil",
+      "4139": "Menziken",
+      "4140": "Oberkulm",
+      "4141": "Reinach (AG)",
+      "4142": "Schlossrued",
+      "4143": "Schmiedrued",
+      "4144": "Schöftland",
+      "4145": "Teufenthal (AG)",
+      "4146": "Unterkulm",
+      "4147": "Zetzwil",
+      "4191": "Ammerswil",
+      "4192": "Boniswil",
+      "4193": "Brunegg",
+      "4194": "Dintikon",
+      "4195": "Egliswil",
+      "4196": "Fahrwangen",
+      "4197": "Hallwil",
+      "4198": "Hendschiken",
+      "4199": "Holderbank (AG)",
+      "4200": "Hunzenschwil",
+      "4201": "Lenzburg",
+      "4202": "Meisterschwanden",
+      "4203": "Möriken-Wildegg",
+      "4204": "Niederlenz",
+      "4205": "Othmarsingen",
+      "4206": "Rupperswil",
+      "4207": "Schafisheim",
+      "4208": "Seengen",
+      "4209": "Seon",
+      "4210": "Staufen",
+      "4252": "Kaiseraugst",
+      "4253": "Magden",
+      "4254": "Möhlin",
+      "4257": "Olsberg",
+      "4258": "Rheinfelden",
+      "4261": "Wallbach",
+      "4263": "Zeiningen",
+      "4264": "Zuzgen",
+      "4271": "Aarburg",
+      "4273": "Bottenwil",
+      "4274": "Brittnau",
+      "4275": "Kirchleerau",
+      "4276": "Kölliken",
+      "4277": "Moosleerau",
+      "4279": "Murgenthal",
+      "4280": "Oftringen",
+      "4281": "Reitnau",
+      "4282": "Rothrist",
+      "4283": "Safenwil",
+      "4284": "Staffelbach",
+      "4285": "Strengelbach",
+      "4286": "Uerkheim",
+      "4287": "Vordemwald",
+      "4288": "Wiliberg",
+      "4289": "Zofingen",
+      "4303": "Böttstein",
+      "4304": "Döttingen",
+      "4305": "Endingen",
+      "4306": "Fisibach",
+      "4307": "Full-Reuenthal",
+      "4309": "Klingnau",
+      "4310": "Koblenz",
+      "4311": "Leibstadt",
+      "4312": "Lengnau (AG)",
+      "4313": "Leuggern",
+      "4314": "Mellikon",
+      "4318": "Schneisingen",
+      "4319": "Siglistorf",
+      "4320": "Tegerfelden",
+      "4324": "Zurzach"
+     }
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law",
+     "only": {
+      "4001": "Aarau",
+      "4002": "Biberstein",
+      "4003": "Buchs (AG)",
+      "4004": "Densbüren",
+      "4005": "Erlinsbach (AG)",
+      "4006": "Gränichen",
+      "4007": "Hirschthal",
+      "4008": "Küttigen",
+      "4009": "Muhen",
+      "4010": "Oberentfelden",
+      "4012": "Suhr",
+      "4013": "Unterentfelden",
+      "4021": "Baden",
+      "4022": "Bellikon",
+      "4023": "Bergdietikon",
+      "4024": "Birmenstorf (AG)",
+      "4026": "Ennetbaden",
+      "4027": "Fislisbach",
+      "4028": "Freienwil",
+      "4029": "Gebenstorf",
+      "4030": "Killwangen",
+      "4031": "Künten",
+      "4032": "Mägenwil",
+      "4033": "Mellingen",
+      "4034": "Neuenhof",
+      "4035": "Niederrohrdorf",
+      "4037": "Oberrohrdorf",
+      "4038": "Obersiggenthal",
+      "4039": "Remetschwil",
+      "4040": "Spreitenbach",
+      "4041": "Stetten (AG)",
+      "4044": "Untersiggenthal",
+      "4045": "Wettingen",
+      "4046": "Wohlenschwil",
+      "4047": "Würenlingen",
+      "4048": "Würenlos",
+      "4049": "Ehrendingen",
+      "4091": "Auenstein",
+      "4092": "Birr",
+      "4093": "Birrhard",
+      "4095": "Brugg",
+      "4099": "Habsburg",
+      "4100": "Hausen (AG)",
+      "4104": "Lupfig",
+      "4105": "Mandach",
+      "4106": "Mönthal",
+      "4107": "Mülligen",
+      "4110": "Remigen",
+      "4111": "Riniken",
+      "4112": "Rüfenach",
+      "4117": "Thalheim (AG)",
+      "4120": "Veltheim (AG)",
+      "4121": "Villigen",
+      "4123": "Windisch",
+      "4124": "Bözberg",
+      "4125": "Schinznach",
+      "4131": "Beinwil am See",
+      "4132": "Birrwil",
+      "4134": "Dürrenäsch",
+      "4135": "Gontenschwil",
+      "4136": "Holziken",
+      "4137": "Leimbach (AG)",
+      "4138": "Leutwil",
+      "4139": "Menziken",
+      "4140": "Oberkulm",
+      "4141": "Reinach (AG)",
+      "4142": "Schlossrued",
+      "4143": "Schmiedrued",
+      "4144": "Schöftland",
+      "4145": "Teufenthal (AG)",
+      "4146": "Unterkulm",
+      "4147": "Zetzwil",
+      "4191": "Ammerswil",
+      "4192": "Boniswil",
+      "4193": "Brunegg",
+      "4194": "Dintikon",
+      "4195": "Egliswil",
+      "4196": "Fahrwangen",
+      "4197": "Hallwil",
+      "4198": "Hendschiken",
+      "4199": "Holderbank (AG)",
+      "4200": "Hunzenschwil",
+      "4201": "Lenzburg",
+      "4202": "Meisterschwanden",
+      "4203": "Möriken-Wildegg",
+      "4204": "Niederlenz",
+      "4205": "Othmarsingen",
+      "4206": "Rupperswil",
+      "4207": "Schafisheim",
+      "4208": "Seengen",
+      "4209": "Seon",
+      "4210": "Staufen",
+      "4252": "Kaiseraugst",
+      "4253": "Magden",
+      "4254": "Möhlin",
+      "4257": "Olsberg",
+      "4258": "Rheinfelden",
+      "4261": "Wallbach",
+      "4263": "Zeiningen",
+      "4264": "Zuzgen",
+      "4271": "Aarburg",
+      "4273": "Bottenwil",
+      "4274": "Brittnau",
+      "4275": "Kirchleerau",
+      "4276": "Kölliken",
+      "4277": "Moosleerau",
+      "4279": "Murgenthal",
+      "4280": "Oftringen",
+      "4281": "Reitnau",
+      "4282": "Rothrist",
+      "4283": "Safenwil",
+      "4284": "Staffelbach",
+      "4285": "Strengelbach",
+      "4286": "Uerkheim",
+      "4287": "Vordemwald",
+      "4288": "Wiliberg",
+      "4289": "Zofingen"
+     }
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law",
+     "only": {
+      "4001": "Aarau",
+      "4002": "Biberstein",
+      "4003": "Buchs (AG)",
+      "4004": "Densbüren",
+      "4005": "Erlinsbach (AG)",
+      "4006": "Gränichen",
+      "4007": "Hirschthal",
+      "4008": "Küttigen",
+      "4009": "Muhen",
+      "4010": "Oberentfelden",
+      "4012": "Suhr",
+      "4013": "Unterentfelden",
+      "4021": "Baden",
+      "4022": "Bellikon",
+      "4023": "Bergdietikon",
+      "4024": "Birmenstorf (AG)",
+      "4026": "Ennetbaden",
+      "4027": "Fislisbach",
+      "4028": "Freienwil",
+      "4029": "Gebenstorf",
+      "4030": "Killwangen",
+      "4031": "Künten",
+      "4032": "Mägenwil",
+      "4033": "Mellingen",
+      "4034": "Neuenhof",
+      "4035": "Niederrohrdorf",
+      "4037": "Oberrohrdorf",
+      "4038": "Obersiggenthal",
+      "4039": "Remetschwil",
+      "4040": "Spreitenbach",
+      "4041": "Stetten (AG)",
+      "4044": "Untersiggenthal",
+      "4045": "Wettingen",
+      "4046": "Wohlenschwil",
+      "4047": "Würenlingen",
+      "4048": "Würenlos",
+      "4049": "Ehrendingen",
+      "4091": "Auenstein",
+      "4092": "Birr",
+      "4093": "Birrhard",
+      "4095": "Brugg",
+      "4099": "Habsburg",
+      "4100": "Hausen (AG)",
+      "4104": "Lupfig",
+      "4105": "Mandach",
+      "4106": "Mönthal",
+      "4107": "Mülligen",
+      "4110": "Remigen",
+      "4111": "Riniken",
+      "4112": "Rüfenach",
+      "4117": "Thalheim (AG)",
+      "4120": "Veltheim (AG)",
+      "4121": "Villigen",
+      "4123": "Windisch",
+      "4124": "Bözberg",
+      "4125": "Schinznach",
+      "4131": "Beinwil am See",
+      "4132": "Birrwil",
+      "4134": "Dürrenäsch",
+      "4135": "Gontenschwil",
+      "4136": "Holziken",
+      "4137": "Leimbach (AG)",
+      "4138": "Leutwil",
+      "4139": "Menziken",
+      "4140": "Oberkulm",
+      "4141": "Reinach (AG)",
+      "4142": "Schlossrued",
+      "4143": "Schmiedrued",
+      "4144": "Schöftland",
+      "4145": "Teufenthal (AG)",
+      "4146": "Unterkulm",
+      "4147": "Zetzwil",
+      "4191": "Ammerswil",
+      "4192": "Boniswil",
+      "4193": "Brunegg",
+      "4194": "Dintikon",
+      "4195": "Egliswil",
+      "4196": "Fahrwangen",
+      "4197": "Hallwil",
+      "4198": "Hendschiken",
+      "4199": "Holderbank (AG)",
+      "4200": "Hunzenschwil",
+      "4201": "Lenzburg",
+      "4202": "Meisterschwanden",
+      "4203": "Möriken-Wildegg",
+      "4204": "Niederlenz",
+      "4205": "Othmarsingen",
+      "4206": "Rupperswil",
+      "4207": "Schafisheim",
+      "4208": "Seengen",
+      "4209": "Seon",
+      "4210": "Staufen",
+      "4252": "Kaiseraugst",
+      "4253": "Magden",
+      "4254": "Möhlin",
+      "4257": "Olsberg",
+      "4258": "Rheinfelden",
+      "4261": "Wallbach",
+      "4263": "Zeiningen",
+      "4264": "Zuzgen",
+      "4271": "Aarburg",
+      "4273": "Bottenwil",
+      "4274": "Brittnau",
+      "4275": "Kirchleerau",
+      "4276": "Kölliken",
+      "4277": "Moosleerau",
+      "4279": "Murgenthal",
+      "4280": "Oftringen",
+      "4281": "Reitnau",
+      "4282": "Rothrist",
+      "4283": "Safenwil",
+      "4284": "Staffelbach",
+      "4285": "Strengelbach",
+      "4286": "Uerkheim",
+      "4287": "Vordemwald",
+      "4288": "Wiliberg",
+      "4289": "Zofingen"
+     }
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law",
+     "only": {
+      "4021": "Baden",
+      "4022": "Bellikon",
+      "4024": "Birmenstorf (AG)",
+      "4026": "Ennetbaden",
+      "4027": "Fislisbach",
+      "4028": "Freienwil",
+      "4029": "Gebenstorf",
+      "4030": "Killwangen",
+      "4031": "Künten",
+      "4032": "Mägenwil",
+      "4033": "Mellingen",
+      "4034": "Neuenhof",
+      "4035": "Niederrohrdorf",
+      "4037": "Oberrohrdorf",
+      "4038": "Obersiggenthal",
+      "4039": "Remetschwil",
+      "4040": "Spreitenbach",
+      "4041": "Stetten (AG)",
+      "4044": "Untersiggenthal",
+      "4045": "Wettingen",
+      "4046": "Wohlenschwil",
+      "4047": "Würenlingen",
+      "4048": "Würenlos",
+      "4049": "Ehrendingen",
+      "4061": "Arni (AG)",
+      "4062": "Berikon",
+      "4063": "Bremgarten (AG)",
+      "4064": "Büttikon",
+      "4065": "Dottikon",
+      "4066": "Eggenwil",
+      "4067": "Fischbach-Göslikon",
+      "4068": "Hägglingen",
+      "4071": "Jonen",
+      "4072": "Niederwil (AG)",
+      "4073": "Oberlunkhofen",
+      "4074": "Oberwil-Lieli",
+      "4075": "Rudolfstetten-Friedlisberg",
+      "4076": "Sarmenstorf",
+      "4077": "Tägerig",
+      "4078": "Uezwil",
+      "4079": "Unterlunkhofen",
+      "4080": "Villmergen",
+      "4081": "Widen",
+      "4082": "Wohlen (AG)",
+      "4083": "Zufikon",
+      "4084": "Islisberg",
+      "4161": "Eiken",
+      "4163": "Frick",
+      "4164": "Gansingen",
+      "4165": "Gipf-Oberfrick",
+      "4169": "Kaisten",
+      "4170": "Laufenburg",
+      "4172": "Münchwilen (AG)",
+      "4173": "Oberhof",
+      "4175": "Oeschgen",
+      "4176": "Schwaderloch",
+      "4177": "Sisseln",
+      "4181": "Wittnau",
+      "4182": "Wölflinswil",
+      "4183": "Zeihen",
+      "4184": "Mettauertal",
+      "4185": "Böztal",
+      "4186": "Herznach-Ueken",
+      "4221": "Abtwil",
+      "4222": "Aristau",
+      "4223": "Auw",
+      "4224": "Beinwil (Freiamt)",
+      "4226": "Besenbüren",
+      "4227": "Bettwil",
+      "4228": "Boswil",
+      "4229": "Bünzen",
+      "4230": "Buttwil",
+      "4231": "Dietwil",
+      "4232": "Geltwil",
+      "4233": "Kallern",
+      "4234": "Merenschwand",
+      "4235": "Mühlau",
+      "4236": "Muri (AG)",
+      "4237": "Oberrüti",
+      "4238": "Rottenschwil",
+      "4239": "Sins",
+      "4240": "Waltenschwil",
+      "4251": "Hellikon",
+      "4255": "Mumpf",
+      "4256": "Obermumpf",
+      "4259": "Schupfart",
+      "4260": "Stein (AG)",
+      "4262": "Wegenstetten",
+      "4303": "Böttstein",
+      "4304": "Döttingen",
+      "4305": "Endingen",
+      "4306": "Fisibach",
+      "4307": "Full-Reuenthal",
+      "4309": "Klingnau",
+      "4310": "Koblenz",
+      "4311": "Leibstadt",
+      "4312": "Lengnau (AG)",
+      "4313": "Leuggern",
+      "4314": "Mellikon",
+      "4318": "Schneisingen",
+      "4319": "Siglistorf",
+      "4320": "Tegerfelden",
+      "4324": "Zurzach"
+     }
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "TG": {
+   "name": {
+    "en": "Thurgau",
+    "de": "Thurgau",
+    "fr": "Thurgovie",
+    "it": "Turgovia"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Labour Day",
+      "de": "Tag der Arbeit",
+      "fr": "Fête du Travail",
+      "it": "Festa del lavoro"
+     },
+     "rule": "05-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "TI": {
+   "name": {
+    "en": "Ticino",
+    "de": "Tessin",
+    "fr": "Tessin",
+    "it": "Ticino"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Epiphany",
+      "de": "Dreikönigstag",
+      "fr": "Épiphanie",
+      "it": "Epifania"
+     },
+     "rule": "01-06",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St Joseph's Day",
+      "de": "Josephstag",
+      "fr": "Saint-Joseph",
+      "it": "San Giuseppe"
+     },
+     "rule": "03-19",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Labour Day",
+      "de": "Tag der Arbeit",
+      "fr": "Fête du Travail",
+      "it": "Festa del lavoro"
+     },
+     "rule": "05-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Saints Peter and Paul",
+      "de": "Peter und Paul",
+      "fr": "Saint-Pierre et Paul",
+      "it": "Santi Pietro e Paolo"
+     },
+     "rule": "06-29",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis",
+      "fr": "Immaculée Conception",
+      "it": "Immacolata Concezione"
+     },
+     "rule": "12-08",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law"
+    }
+   ]
+  },
+  "VD": {
+   "name": {
+    "en": "Vaud",
+    "de": "Waadt",
+    "fr": "Vaud",
+    "it": "Vaud"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Fast Monday",
+      "de": "Bettagsmontag",
+      "fr": "Lundi du Jeûne",
+      "it": "Lunedì di Quaresima"
+     },
+     "rule": "lundi_du_jeune",
+     "status": "law"
+    }
+   ]
+  },
+  "VS": {
+   "name": {
+    "en": "Valais",
+    "de": "Wallis",
+    "fr": "Valais",
+    "it": "Vallese"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St Joseph's Day",
+      "de": "Josephstag",
+      "fr": "Saint-Joseph",
+      "it": "San Giuseppe"
+     },
+     "rule": "03-19",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis",
+      "fr": "Immaculée Conception",
+      "it": "Immacolata Concezione"
+     },
+     "rule": "12-08",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "St. Stephen's Day",
+      "de": "Stephanstag",
+      "fr": "Saint-Etienne",
+      "it": "Giorno di Santo Stefano"
+     },
+     "rule": "12-26",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law"
+    }
+   ]
+  },
+  "NE": {
+   "name": {
+    "en": "Neuchâtel",
+    "de": "Neuenburg",
+    "fr": "Neuchâtel",
+    "it": "Neuchâtel"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Establishment of the Republic",
+      "de": "Jahrestag der Ausrufung der Republik",
+      "fr": "Instauration de la République",
+      "it": "Istituzione della Repubblica"
+     },
+     "rule": "03-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Labour Day",
+      "de": "Tag der Arbeit",
+      "fr": "Fête du Travail",
+      "it": "Festa del lavoro"
+     },
+     "rule": "05-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  },
+  "GE": {
+   "name": {
+    "en": "Geneva",
+    "de": "Genf",
+    "fr": "Genève",
+    "it": "Ginevra"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Restoration of the Republic",
+      "de": "Wiederherstellung der Republik",
+      "fr": "Restauration de la République",
+      "it": "Restauro della Repubblica"
+     },
+     "rule": "12-31",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Jeûne genevois",
+      "de": "Genfer Bettag",
+      "fr": "Jeûne genevois",
+      "it": "Digiuno Ginevrino"
+     },
+     "rule": "jeune_genevois",
+     "status": "law"
+    }
+   ]
+  },
+  "JU": {
+   "name": {
+    "en": "Jura",
+    "de": "Jura",
+    "fr": "Jura",
+    "it": "Giura"
+   },
+   "holidays": [
+    {
+     "name": {
+      "en": "New Year's Day",
+      "de": "Neujahrstag",
+      "fr": "Nouvel an",
+      "it": "Capodanno"
+     },
+     "rule": "01-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Berchtold's Day",
+      "de": "Berchtoldstag",
+      "fr": "Saint-Berchtold",
+      "it": "Santo Berchold"
+     },
+     "rule": "01-02",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Labour Day",
+      "de": "Tag der Arbeit",
+      "fr": "Fête du Travail",
+      "it": "Festa del lavoro"
+     },
+     "rule": "05-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Celebration of independence",
+      "de": "Fest der Unabhängigkeit",
+      "fr": "Commémoration du plébiscite jurassien",
+      "it": "Commemorazione del plebiscito del Giura"
+     },
+     "rule": "06-23",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Swiss National Day",
+      "de": "Bundesfeiertag",
+      "fr": "Fête nationale suisse",
+      "it": "Festa nazionale"
+     },
+     "rule": "08-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Assumption Day",
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "it": "Assunzione"
+     },
+     "rule": "08-15",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "it": "Ognissanti"
+     },
+     "rule": "11-01",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Christmas Day",
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "it": "Natale"
+     },
+     "rule": "12-25",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Easter Monday",
+      "de": "Ostermontag",
+      "fr": "Lundi de Pâques",
+      "it": "Lunedì di Pasqua"
+     },
+     "rule": "easter+1",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Ascension Day",
+      "de": "Auffahrt",
+      "fr": "Ascension",
+      "it": "Ascensione"
+     },
+     "rule": "easter+39",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag",
+      "fr": "Lundi de Pentecôte",
+      "it": "Lunedì di Pentecoste"
+     },
+     "rule": "easter+50",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam",
+      "fr": "Fête-Dieu",
+      "it": "Corpus Domini"
+     },
+     "rule": "easter+60",
+     "status": "law"
+    },
+    {
+     "name": {
+      "en": "Good Friday",
+      "de": "Karfreitag",
+      "fr": "Vendredi saint",
+      "it": "Venerdì Santo"
+     },
+     "rule": "easter-2",
+     "status": "law"
+    }
+   ]
+  }
+ }
+}

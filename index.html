@@ -3,21 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-en="City Holidays" data-de="Feiertage nach Stadt">City Holidays</title>
+<title data-title-en="Holidays in Switzerland" data-title-de="Feiertage in der Schweiz" data-title-fr="Jours fériés en Suisse" data-title-it="Giorni festivi in Svizzera">Holidays in Switzerland</title>
 </head>
 <body>
 <table width="100%">
   <tr>
     <td></td>
-    <td align="right"><select id="lang" aria-label="Language"><option value="en">English</option><option value="de">Deutsch</option></select></td>
+    <td align="right"><select id="lang" aria-label="Language"><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="it">Italiano</option></select></td>
   </tr>
 </table>
 
-<h1><span data-l="en">City Holidays</span><span data-l="de" hidden>Feiertage nach Stadt</span></h1>
+<h1><span data-l="en">Holidays in Switzerland</span><span data-l="de" hidden>Feiertage in der Schweiz</span><span data-l="fr" hidden>Jours fériés en Suisse</span><span data-l="it" hidden>Giorni festivi in Svizzera</span></h1>
+
+<p><input type="search" id="q" size="40" autocomplete="off" data-placeholder-en="Municipality, postcode or street" data-placeholder-de="Gemeinde, PLZ oder Strasse" data-placeholder-fr="Commune, NPA ou rue" data-placeholder-it="Comune, NPA o via" placeholder="Municipality, postcode or street"></p>
+<ul id="results"></ul>
+
+<h2><span data-l="en">Cantons</span><span data-l="de" hidden>Kantone</span><span data-l="fr" hidden>Cantons</span><span data-l="it" hidden>Cantoni</span></h2>
 <ul>
-  <li><a href="zurich/"><span data-l="en">Zurich, Switzerland</span><span data-l="de" hidden>Zürich, Schweiz</span></a></li>
+  <li><a href="ag/"><span data-l="en">Aargau</span><span data-l="de" hidden>Aargau</span><span data-l="fr" hidden>Argovie</span><span data-l="it" hidden>Argovia</span></a></li>
+  <li><a href="ar/"><span data-l="en">Appenzell Ausserrhoden</span><span data-l="de" hidden>Appenzell Ausserrhoden</span><span data-l="fr" hidden>Appenzell Rhodes-Extérieures</span><span data-l="it" hidden>Appenzello Esterno</span></a></li>
+  <li><a href="ai/"><span data-l="en">Appenzell Innerrhoden</span><span data-l="de" hidden>Appenzell Innerrhoden</span><span data-l="fr" hidden>Appenzell Rhodes-Intérieures</span><span data-l="it" hidden>Appenzello Interno</span></a></li>
+  <li><a href="bl/"><span data-l="en">Basel-Landschaft</span><span data-l="de" hidden>Basel-Landschaft</span><span data-l="fr" hidden>Bâle-Campagne</span><span data-l="it" hidden>Basilea Campagna</span></a></li>
+  <li><a href="bs/"><span data-l="en">Basel-Stadt</span><span data-l="de" hidden>Basel-Stadt</span><span data-l="fr" hidden>Bâle-Ville</span><span data-l="it" hidden>Basilea Città</span></a></li>
+  <li><a href="be/"><span data-l="en">Bern</span><span data-l="de" hidden>Bern</span><span data-l="fr" hidden>Berne</span><span data-l="it" hidden>Berna</span></a></li>
+  <li><a href="fr/"><span data-l="en">Fribourg</span><span data-l="de" hidden>Freiburg</span><span data-l="fr" hidden>Fribourg</span><span data-l="it" hidden>Friburgo</span></a></li>
+  <li><a href="ge/"><span data-l="en">Geneva</span><span data-l="de" hidden>Genf</span><span data-l="fr" hidden>Genève</span><span data-l="it" hidden>Ginevra</span></a></li>
+  <li><a href="gl/"><span data-l="en">Glarus</span><span data-l="de" hidden>Glarus</span><span data-l="fr" hidden>Glaris</span><span data-l="it" hidden>Glarona</span></a></li>
+  <li><a href="gr/"><span data-l="en">Graubünden</span><span data-l="de" hidden>Graubünden</span><span data-l="fr" hidden>Grisons</span><span data-l="it" hidden>Grigioni</span></a></li>
+  <li><a href="ju/"><span data-l="en">Jura</span><span data-l="de" hidden>Jura</span><span data-l="fr" hidden>Jura</span><span data-l="it" hidden>Giura</span></a></li>
+  <li><a href="lu/"><span data-l="en">Lucerne</span><span data-l="de" hidden>Luzern</span><span data-l="fr" hidden>Lucerne</span><span data-l="it" hidden>Lucerna</span></a></li>
+  <li><a href="ne/"><span data-l="en">Neuchâtel</span><span data-l="de" hidden>Neuenburg</span><span data-l="fr" hidden>Neuchâtel</span><span data-l="it" hidden>Neuchâtel</span></a></li>
+  <li><a href="nw/"><span data-l="en">Nidwalden</span><span data-l="de" hidden>Nidwalden</span><span data-l="fr" hidden>Nidwald</span><span data-l="it" hidden>Nidvaldo</span></a></li>
+  <li><a href="ow/"><span data-l="en">Obwalden</span><span data-l="de" hidden>Obwalden</span><span data-l="fr" hidden>Obwald</span><span data-l="it" hidden>Obvaldo</span></a></li>
+  <li><a href="sh/"><span data-l="en">Schaffhausen</span><span data-l="de" hidden>Schaffhausen</span><span data-l="fr" hidden>Schaffhouse</span><span data-l="it" hidden>Sciaffusa</span></a></li>
+  <li><a href="sz/"><span data-l="en">Schwyz</span><span data-l="de" hidden>Schwyz</span><span data-l="fr" hidden>Schwytz</span><span data-l="it" hidden>Svitto</span></a></li>
+  <li><a href="so/"><span data-l="en">Solothurn</span><span data-l="de" hidden>Solothurn</span><span data-l="fr" hidden>Soleure</span><span data-l="it" hidden>Soletta</span></a></li>
+  <li><a href="sg/"><span data-l="en">St. Gallen</span><span data-l="de" hidden>St. Gallen</span><span data-l="fr" hidden>Saint-Gall</span><span data-l="it" hidden>San Gallo</span></a></li>
+  <li><a href="tg/"><span data-l="en">Thurgau</span><span data-l="de" hidden>Thurgau</span><span data-l="fr" hidden>Thurgovie</span><span data-l="it" hidden>Turgovia</span></a></li>
+  <li><a href="ti/"><span data-l="en">Ticino</span><span data-l="de" hidden>Tessin</span><span data-l="fr" hidden>Tessin</span><span data-l="it" hidden>Ticino</span></a></li>
+  <li><a href="ur/"><span data-l="en">Uri</span><span data-l="de" hidden>Uri</span><span data-l="fr" hidden>Uri</span><span data-l="it" hidden>Uri</span></a></li>
+  <li><a href="vs/"><span data-l="en">Valais</span><span data-l="de" hidden>Wallis</span><span data-l="fr" hidden>Valais</span><span data-l="it" hidden>Vallese</span></a></li>
+  <li><a href="vd/"><span data-l="en">Vaud</span><span data-l="de" hidden>Waadt</span><span data-l="fr" hidden>Vaud</span><span data-l="it" hidden>Vaud</span></a></li>
+  <li><a href="zg/"><span data-l="en">Zug</span><span data-l="de" hidden>Zug</span><span data-l="fr" hidden>Zoug</span><span data-l="it" hidden>Zugo</span></a></li>
+  <li><a href="zh/"><span data-l="en">Zurich</span><span data-l="de" hidden>Zürich</span><span data-l="fr" hidden>Zurich</span><span data-l="it" hidden>Zurigo</span></a></li>
 </ul>
 
-<script src="lang.js"></script>
+<hr>
+<p><small><span data-l="en">Data:</span><span data-l="de" hidden>Daten:</span><span data-l="fr" hidden>Données :</span><span data-l="it" hidden>Dati:</span> <a href="https://www.openholidaysapi.org/">OpenHolidays</a> (ODbL), <a href="https://www.swisstopo.admin.ch/">swisstopo</a>, <a href="https://github.com/nielstron/local-street-db">local-street-db</a> (OpenStreetMap, ODbL)</small></p>
+<script src="site.js"></script>
+<script src="vendor/pako.min.js"></script>
+<script src="vendor/street-lookup.js"></script>
+<script src="search.js"></script>
 </body>
 </html>
