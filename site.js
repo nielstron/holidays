@@ -31,9 +31,7 @@
     els = document.querySelectorAll("[data-placeholder-" + l + "]");
     for (i = 0; i < els.length; i++) els[i].placeholder = els[i].getAttribute("data-placeholder-" + l);
     els = document.querySelectorAll("[data-date]");
-    for (i = 0; i < els.length; i++) els[i].textContent = format(els[i].getAttribute("data-date"), { day: "numeric", month: "long", year: "numeric" }, l);
-    els = document.querySelectorAll("[data-weekday]");
-    for (i = 0; i < els.length; i++) els[i].textContent = format(els[i].getAttribute("data-weekday"), { weekday: "long" }, l);
+    for (i = 0; i < els.length; i++) els[i].textContent = format(els[i].getAttribute("data-date"), { weekday: "short", day: "numeric", month: "long", year: "numeric" }, l);
     box.value = l;
     window.siteLang = l;
   }

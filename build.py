@@ -34,7 +34,6 @@ UI = {
     "local": {"en": "Some municipalities have additional holidays.", "de": "Einige Gemeinden haben zusätzliche Feiertage.",
               "fr": "Certaines communes ont des jours fériés supplémentaires.", "it": "Alcuni comuni hanno giorni festivi supplementari."},
     "date": {"en": "Date", "de": "Datum", "fr": "Date", "it": "Data"},
-    "weekday": {"en": "Weekday", "de": "Wochentag", "fr": "Jour", "it": "Giorno"},
     "holiday": {"en": "Holiday", "de": "Feiertag", "fr": "Jour férié", "it": "Festività"},
     "data": {"en": "Data:", "de": "Daten:", "fr": "Données :", "it": "Dati:"},
 }
@@ -175,12 +174,12 @@ def year_table(hs, y):
     for h in sorted(hs, key=lambda h: date_of(h["rule"], y)):
         dt = date_of(h["rule"], y)
         attr = "" if h["status"] == "law" else f' data-customary bgcolor="{TINT}"'
-        rows.append(f'    <tr{attr}><td nowrap data-date="{dt}">{dt}</td><td nowrap data-weekday="{dt}">{dt:%A}</td><td>{t(h["name"])}</td></tr>')
+        rows.append(f'    <tr{attr}><td nowrap data-date="{dt}">{dt:%a} {dt}</td><td>{t(h["name"])}</td></tr>')
     rows = "\n".join(rows)
     return f'''<h2>{y}</h2>
 <table cellpadding="8" cellspacing="0" frame="void" rules="groups">
   <thead>
-    <tr><th align="left">{t(UI["date"])}</th><th align="left">{t(UI["weekday"])}</th><th align="left">{t(UI["holiday"])}</th></tr>
+    <tr><th align="left">{t(UI["date"])}</th><th align="left">{t(UI["holiday"])}</th></tr>
   </thead>
   <tbody>
 {rows}
