@@ -7,6 +7,19 @@ WEEKDAYS = {
 }
 
 
+MONTHS = {
+    "en": ["January", "February", "March", "April", "May", "June", "July",
+           "August", "September", "October", "November", "December"],
+    "de": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli",
+           "August", "September", "Oktober", "November", "Dezember"],
+}
+
+
+def fmt_date(dt):
+    return t(f"{dt.day} {MONTHS['en'][dt.month - 1]} {dt.year}",
+             f"{dt.day}. {MONTHS['de'][dt.month - 1]} {dt.year}")
+
+
 def t(en, de):
     """Text in both languages; JS shows one. Without JS, English is shown."""
     return f'<span data-l="en">{en}</span><span data-l="de" hidden>{de}</span>'
@@ -73,7 +86,7 @@ def year_table(y):
         dt = f(y)
         wd = t(WEEKDAYS["en"][dt.weekday()], WEEKDAYS["de"][dt.weekday()])
         attr = "" if law else " data-customary"
-        rows.append(f"    <tr{attr}><td>{dt}</td><td>{wd}</td><td>{t(en, de)}</td><td>{LAW if law else CUSTOM}</td></tr>")
+        rows.append(f"    <tr{attr}><td>{fmt_date(dt)}</td><td>{wd}</td><td>{t(en, de)}</td><td>{LAW if law else CUSTOM}</td></tr>")
     rows = "\n".join(rows)
     return f'''<h2 id="y{y}">{y}</h2>
 <table border="1">
