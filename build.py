@@ -89,9 +89,9 @@ def year_table(y):
         rows.append(f"    <tr{attr}><td>{fmt_date(dt)}</td><td>{wd}</td><td>{t(en, de)}</td><td>{LAW if law else CUSTOM}</td></tr>")
     rows = "\n".join(rows)
     return f'''<h2 id="y{y}">{y}</h2>
-<table border="1">
+<table cellpadding="8" cellspacing="0" frame="void" rules="groups">
   <thead>
-    <tr><th>{t("Date", "Datum")}</th><th>{t("Weekday", "Wochentag")}</th><th>{t("Holiday", "Feiertag")}</th><th>{t("Status", "Status")}</th></tr>
+    <tr><th align="left">{t("Date", "Datum")}</th><th align="left">{t("Weekday", "Wochentag")}</th><th align="left">{t("Holiday", "Feiertag")}</th><th align="left">{t("Status", "Status")}</th></tr>
   </thead>
   <tbody>
 {rows}
