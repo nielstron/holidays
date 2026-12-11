@@ -53,8 +53,7 @@ def end(prefix):
 
 
 # ---- Zurich ----
-LAW = t("By law", "Gesetzlich")
-CUSTOM = t("Customary", "Üblich")
+CUSTOM_COLOR = "#fff1cc"  # row tint for customary (not by law) holidays
 
 
 def easter(y):
@@ -85,13 +84,13 @@ def year_table(y):
     for en, de, law, f in ZURICH:
         dt = f(y)
         wd = t(WEEKDAYS["en"][dt.weekday()], WEEKDAYS["de"][dt.weekday()])
-        attr = "" if law else " data-customary"
-        rows.append(f"    <tr{attr}><td>{fmt_date(dt)}</td><td>{wd}</td><td>{t(en, de)}</td><td>{LAW if law else CUSTOM}</td></tr>")
+        attr = "" if law else f' data-customary bgcolor="{CUSTOM_COLOR}"'
+        rows.append(f"    <tr{attr}><td>{fmt_date(dt)}</td><td>{wd}</td><td>{t(en, de)}</td></tr>")
     rows = "\n".join(rows)
     return f'''<h2 id="y{y}">{y}</h2>
 <table cellpadding="8" cellspacing="0" frame="void" rules="groups">
   <thead>
-    <tr><th align="left">{t("Date", "Datum")}</th><th align="left">{t("Weekday", "Wochentag")}</th><th align="left">{t("Holiday", "Feiertag")}</th><th align="left">{t("Status", "Status")}</th></tr>
+    <tr><th align="left">{t("Date", "Datum")}</th><th align="left">{t("Weekday", "Wochentag")}</th><th align="left">{t("Holiday", "Feiertag")}</th></tr>
   </thead>
   <tbody>
 {rows}
@@ -101,7 +100,7 @@ def year_table(y):
 
 zurich = page("Holidays in Zurich", "Feiertage in Zürich",
               f'<a href="../">&larr; {t("All cities", "Alle Städte")}</a>', f'''<h1>{t("Holidays in Zurich", "Feiertage in Zürich")}</h1>
-<p><label><input type="checkbox" id="customary"> {t("Show customary holidays", "Übliche Feiertage anzeigen")}</label></p>
+<table cellpadding="4" cellspacing="0"><tr bgcolor="{CUSTOM_COLOR}"><td><label><input type="checkbox" id="customary"> {t("Show customary holidays", "Übliche Feiertage anzeigen")}</label></td></tr></table>
 
 {year_table(2026)}
 
