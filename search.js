@@ -13,6 +13,11 @@
     return s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   }
 
+  function placeLabel(p) {
+    var m = index.m[p[2]];
+    return p[0] + " " + (norm(p[1]) === norm(m[0]) ? label(p[2]) : p[1] + ", " + label(p[2]));
+  }
+
   function label(bfs) {
     var m = index.m[bfs];
     return /\(..\)$/.test(m[0]) ? m[0] : m[0] + " (" + m[1] + ")";
@@ -26,7 +31,7 @@
       if (!seen[key]) { seen[key] = 1; out.push({ bfs: bfs, text: text }); }
     }
     if (/^\d+$/.test(nq)) {
-      index.p.forEach(function (p) { if (p[0].indexOf(nq) === 0) add(p[2], p[0] + " " + p[1] + " → " + label(p[2])); });
+      index.p.forEach(function (p) { if (p[0].indexOf(nq) === 0) add(p[2], placeLabel(p)); });
       return out;
     }
     var starts = [], contains = [];
@@ -38,7 +43,7 @@
     starts.concat(contains).forEach(function (bfs) { add(bfs, label(bfs)); });
     index.p.forEach(function (p) {
       var n = norm(p[1]);
-      if (n !== norm(index.m[p[2]][0]) && n.indexOf(nq) === 0) add(p[2], p[0] + " " + p[1] + " → " + label(p[2]));
+      if (n !== norm(index.m[p[2]][0]) && n.indexOf(nq) === 0) add(p[2], placeLabel(p));
     });
     return out;
   }
@@ -113,7 +118,9 @@
     });
   }
 
-  function show(items) {
+  var LOADING = { en: "Searching\u2026", de: "Suche\u2026", fr: "Recherche\u2026", it: "Ricerca\u2026" };
+
+  function show(items, loading) {
     list.innerHTML = "";
     items.slice(0, 15).forEach(function (it) {
       var li = document.createElement("li"), a = document.createElement("a");
@@ -122,19 +129,25 @@
       li.appendChild(a);
       list.appendChild(li);
     });
+    if (loading) {
+      var li = document.createElement("li");
+      li.textContent = LOADING[window.siteLang] || LOADING.en;
+      list.appendChild(li);
+    }
   }
 
   function run() {
-    if (!index) return;
+    if (!index) { if (input.value) show([], true); return; }
     var q = input.value, id = ++seq;
     var found = local(q).slice(0, 8);
-    show(found);
+    var streetQuery = q.replace(/[\d,\s]/g, "").length >= 3;
+    show(found, streetQuery);
     clearTimeout(timer);
-    if (/^\s*\d+\s*$/.test(q)) return;
+    if (!streetQuery) return;
     timer = setTimeout(function () {
       streetSearch(q, id).then(function (more) {
         if (id === seq) show(found.concat(more.slice(0, 15 - found.length)));
-      }).catch(function () {});
+      }).catch(function () { if (id === seq) show(found); });
     }, 250);
   }
 
