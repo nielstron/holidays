@@ -175,7 +175,7 @@ def year_table(hs, y):
     for h in sorted(hs, key=lambda h: date_of(h["rule"], y)):
         dt = date_of(h["rule"], y)
         attr = "" if h["status"] == "law" else f' data-customary bgcolor="{TINT}"'
-        rows.append(f'    <tr{attr}><td data-date="{dt}">{dt}</td><td data-weekday="{dt}">{dt:%A}</td><td>{t(h["name"])}</td></tr>')
+        rows.append(f'    <tr{attr}><td nowrap data-date="{dt}">{dt}</td><td nowrap data-weekday="{dt}">{dt:%A}</td><td>{t(h["name"])}</td></tr>')
     rows = "\n".join(rows)
     return f'''<h2>{y}</h2>
 <table cellpadding="8" cellspacing="0" frame="void" rules="groups">
@@ -188,11 +188,20 @@ def year_table(hs, y):
 </table>'''
 
 
+def side_by_side(blocks, gap=48):
+    """Blocks float left (HTML align attribute): side by side when they fit, stacked otherwise."""
+    cells = "".join(f'<table align="left" cellpadding="0" cellspacing="0"><tr><td valign="top">{b}</td><td width="{gap}"></td></tr></table>\n' for b in blocks)
+    return cells + '<br clear="all">'
+
+
+def columns(items, per_column=30):
+    chunks = [items[i:i + per_column] for i in range(0, len(items), per_column)]
+    return side_by_side(["<ul>\n" + "\n".join(c) + "\n</ul>" for c in chunks], gap=16)
+
+
 def holiday_tables(hs):
-    toggle = ""
-    if any(h["status"] != "law" for h in hs):
-        toggle = f'<table cellpadding="4" cellspacing="0"><tr bgcolor="{TINT}"><td><label><input type="checkbox" id="customary"> {t(UI["customary"])}</label></td></tr></table>\n\n'
-    return toggle + "\n\n".join(year_table(hs, y) for y in YEARS)
+    toggle = f'<table cellpadding="4" cellspacing="0"><tr bgcolor="{TINT}"><td><label><input type="checkbox" id="customary"> {t(UI["customary"])}</label></td></tr></table>\n\n'
+    return toggle + "\n" + side_by_side([year_table(hs, y) for y in YEARS])
 
 
 def main():
@@ -222,11 +231,11 @@ def main():
         # canton page
         hs = holidays_for(hol, ct)
         local = any("only" in h for h in c["holidays"])
-        items = "\n".join(f'  <li><a href="{slug(m["name"])}/">{html.escape(m["name"])}</a></li>' for _, m in members)
+        items = [f'  <li><a href="{slug(m["name"])}/">{html.escape(m["name"])}</a></li>' for _, m in members]
         body = (f'<h1>{t(UI["canton_of"], cname)}</h1>\n\n'
                 + (f'<p>{t(UI["local"])}</p>\n\n' if local else "")
                 + holiday_tables(hs)
-                + f'\n\n<h2>{t(UI["municipalities"])}</h2>\n<ul>\n{items}\n</ul>')
+                + f'\n\n<h2>{t(UI["municipalities"])}</h2>\n{columns(items)}')
         (ROOT / ct.lower()).mkdir(exist_ok=True)
         (ROOT / ct.lower() / "index.html").write_text(page(ct_title, f'<a href="../">{t(ch)}</a>', body, "../"))
 
