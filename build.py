@@ -31,8 +31,6 @@ UI = {
     "municipalities": {"en": "Municipalities", "de": "Gemeinden", "fr": "Communes", "it": "Comuni"},
     "search": {"en": "Municipality, postcode or street", "de": "Gemeinde, PLZ oder Strasse", "fr": "Commune, NPA ou rue", "it": "Comune, NPA o via"},
     "customary": {"en": "Customary holidays", "de": "Übliche Feiertage", "fr": "Jours fériés usuels", "it": "Festività usuali"},
-    "local": {"en": "Some municipalities have additional holidays.", "de": "Einige Gemeinden haben zusätzliche Feiertage.",
-              "fr": "Certaines communes ont des jours fériés supplémentaires.", "it": "Alcuni comuni hanno giorni festivi supplementari."},
     "date": {"en": "Date", "de": "Datum", "fr": "Date", "it": "Data"},
     "holiday": {"en": "Holiday", "de": "Feiertag", "fr": "Jour férié", "it": "Festività"},
     "data": {"en": "Data:", "de": "Daten:", "fr": "Données :", "it": "Dati:"},
@@ -232,10 +230,8 @@ def main():
             out.write_text(page(title, crumbs, body, "../../", toggle=True))
         # canton page
         hs = holidays_for(hol, ct)
-        local = any("only" in h for h in c["holidays"])
         items = [f'  <li><a href="{slug(m["name"])}/">{html.escape(m["name"])}</a></li>' for _, m in members]
         body = (f'<h1>{t(UI["canton_of"], cname)}</h1>\n\n'
-                + (f'<p>{t(UI["local"])}</p>\n\n' if local else "")
                 + holiday_tables(hs)
                 + f'\n\n<h2>{t(UI["municipalities"])}</h2>\n{columns(items)}')
         (ROOT / ct.lower()).mkdir(exist_ok=True)
