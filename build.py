@@ -88,22 +88,14 @@ def year_table(y):
 
 zurich = page("Holidays in Zurich", "Feiertage in Zürich",
               f'<a href="../">&larr; {t("All cities", "Alle Städte")}</a>', f'''<h1>{t("Holidays in Zurich", "Feiertage in Zürich")}</h1>
-<p>{t('The public holidays that apply in the city of Zurich, Switzerland. Holidays marked <em>By law</em> are the nine days the Canton of Zurich gives the same status as Sundays (Ruhetags- und Ladenöffnungsgesetz, LS 822.4, &sect; 1).',
-      'Die Feiertage, die in der Stadt Zürich gelten. Als <em>Gesetzlich</em> markiert sind die neun Tage, die der Kanton Zürich den Sonntagen gleichstellt (Ruhetags- und Ladenöffnungsgesetz, LS 822.4, &sect; 1).')}</p>
-
-<p><label><input type="checkbox" id="customary"> {t("Also show customary holidays (commonly given off, but not required by law)",
-      "Auch übliche Feiertage anzeigen (oft arbeitsfrei, aber nicht gesetzlich vorgeschrieben)")}</label></p>
-
-<p>{t("Jump to:", "Springe zu:")} <a href="#y2026">2026</a> | <a href="#y2027">2027</a></p>
+<p><label><input type="checkbox" id="customary"> {t("Show customary holidays", "Übliche Feiertage anzeigen")}</label></p>
 
 {year_table(2026)}
 
 {year_table(2027)}
 
 <hr>
-<p><small>{t("Source:", "Quelle:")} <a href="https://www.zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html">{t("Canton of Zurich, Feiertage", "Kanton Zürich, Feiertage")}</a>.
-{t("Whether you get a customary holiday off depends on your employment contract.",
-   "Ob ein üblicher Feiertag arbeitsfrei ist, hängt vom Arbeitsvertrag ab.")}</small></p>
+<p><small>{t("Source:", "Quelle:")} <a href="https://www.zh.ch/de/wirtschaft-arbeit/arbeitsbedingungen/arbeitsssicherheit-gesundheitsschutz/arbeits-ruhezeiten/feiertage.html">{t("Canton of Zurich", "Kanton Zürich")}</a></small></p>
 
 <script>
 var box = document.getElementById("customary");
@@ -117,9 +109,6 @@ update();
 ''') + end("../")
 
 index = page("City Holidays", "Feiertage nach Stadt", "", f'''<h1>{t("City Holidays", "Feiertage nach Stadt")}</h1>
-<p>{t("Public holidays, city by city.", "Feiertage, Stadt für Stadt.")}</p>
-
-<h2>{t("Cities", "Städte")}</h2>
 <ul>
   <li><a href="zurich/">{t("Zurich, Switzerland", "Zürich, Schweiz")}</a></li>
 </ul>
