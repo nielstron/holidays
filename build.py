@@ -53,7 +53,7 @@ def end(prefix):
 
 
 # ---- Zurich ----
-CUSTOM_COLOR = "#fff1cc"  # row tint for customary (not by law) holidays
+CUSTOM_COLOR = "#ddeeff"  # row tint for customary (not by law) holidays
 
 
 def easter(y):
