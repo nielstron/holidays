@@ -12,5 +12,5 @@ Generates `index.html`, one page per canton (`zh/`) and per municipality (`zh/zu
 
 - `data/holidays.json`: holiday rules per canton (`rule`, `status` law/customary, optional `only` = BFS numbers). Drafted from the [OpenHolidays API](https://www.openholidaysapi.org/) (ODbL) with `tools/draft_from_openholidays.py`, then edited by hand.
 - `data/plz.csv.zip`: swisstopo official postcode directory (municipalities, postcodes, localities).
-- `data/boundaries.json`: municipal boundaries from swisstopo swissBOUNDARIES3D, simplified with `tools/boundaries.sh` (needs mapshaper).
+- `data/boundaries.json`: municipal boundaries from swisstopo swissBOUNDARIES3D, simplified with `tools/boundaries.sh`.
 - Street search: [local-street-db](https://github.com/nielstron/local-street-db) (OpenStreetMap, ODbL), vendored in `vendor/`.
